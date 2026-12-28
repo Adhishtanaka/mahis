@@ -4,16 +4,20 @@ A 20 MB Sinhala text-to-speech model with two voices, `me` and `her`. Each has a
 
 It is fine-tuned from [Piper's Sinhala voice](https://huggingface.co/datasets/rhasspy/piper-checkpoints/tree/main/si/si_LK/google/medium) using [train_piper.ipynb](train_piper.ipynb).
 
+## Whose voices these are
+
+The voices belong to Thiramithu Kulasooriya and Niveesha Nandasena. They are real people, so please don't use this model to harm them or anyone else. That means no impersonating them, no scams or fake recordings, no harassment, and no sexual or hateful content in their voices. If you share audio made with it, say that it is AI-generated.
+
 ## Samples
 
-Every clip came straight out of the 20 MB model. Each line is written to fit its mood.
+Every clip came straight out of the 20 MB model. Each line is written to fit its mood, and both voices say the same four lines so you can compare them.
 
 | Speaker | `-s` | Listen | Text | Meaning |
 |---|---|---|---|---|
-| `me` | 0 | [play](samples/me.mp3) | අද උදේ මම කඩේට ගිහින් පාන් ගෙඩියක් අරගෙන ආවා. දැන් තේ එකක් හදනවා. | I went to the shop this morning and got a loaf of bread. Now I'm making tea. |
-| `me_happy` | 1 | [play](samples/me_happy.mp3) | අපි මැච් එක දින්නා! මට තාම විශ්වාස කරන්න බෑ, හරිම සතුටුයි! | We won the match! I still can't believe it, I'm so happy! |
-| `me_sad` | 2 | [play](samples/me_sad.mp3) | එයා ගියාට පස්සේ ගෙදර හරිම පාළුයි. මට එයාව ගොඩක් මතක් වෙනවා. | The house is so empty since they left. I miss them a lot. |
-| `me_angry` | 3 | [play](samples/me_angry.mp3) | ඇති දැන්! කට වහගන්නවා! මට තවත් බොරු අහන්න බෑ! | Enough! Shut your mouth! I can't listen to any more lies! |
+| `me` | 0 | [play](samples/me.mp3) | හෙට උදේ අටට කෝච්චිය තියෙනවා. අපි හතහමාරට ස්ටේෂන් එකට යමු. | The train is at eight tomorrow morning. Let's get to the station at half past seven. |
+| `me_happy` | 1 | [play](samples/me_happy.mp3) | ෂා! මේ තෑග්ග මටද? හරිම ලස්සනයි! ගොඩක් ස්තූතියි! | Wow! Is this present for me? It's beautiful! Thank you so much! |
+| `me_sad` | 2 | [play](samples/me_sad.mp3) | මම විභාගෙ ෆේල් වුණා. මෙච්චර මහන්සි වෙලත් වැඩක් වුණේ නෑ. | I failed the exam. All that hard work was for nothing. |
+| `me_angry` | 3 | [play](samples/me_angry.mp3) | මට කතා කරන්න එන්න එපා! ඔයා නිසා ඔක්කොම විනාස වුණා! යනවා මෙතනින්! | Don't you come talking to me! Everything is ruined because of you! Get out of here! |
 | `her` | 4 | [play](samples/her.mp3) | හෙට උදේ අටට කෝච්චිය තියෙනවා. අපි හතහමාරට ස්ටේෂන් එකට යමු. | The train is at eight tomorrow morning. Let's get to the station at half past seven. |
 | `her_happy` | 5 | [play](samples/her_happy.mp3) | ෂා! මේ තෑග්ග මටද? හරිම ලස්සනයි! ගොඩක් ස්තූතියි! | Wow! Is this present for me? It's beautiful! Thank you so much! |
 | `her_sad` | 6 | [play](samples/her_sad.mp3) | මම විභාගෙ ෆේල් වුණා. මෙච්චර මහන්සි වෙලත් වැඩක් වුණේ නෑ. | I failed the exam. All that hard work was for nothing. |
