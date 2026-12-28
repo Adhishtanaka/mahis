@@ -87,4 +87,4 @@ Open [train_piper.ipynb](train_piper.ipynb) in Google Colab with an L4 or T4 GPU
 
 ## License
 
-Non-commercial use only, because of the clips it was trained on. The starting voice was trained on Google's OpenSLR 30 recordings, which are CC BY-SA 4.0.
+Non-commercial use only. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

@@ -1,0 +1,40 @@
+Mahis
+Copyright (c) 2026 Adhishtanaka Kulasooriya
+Licensed under CC BY-NC 4.0. See LICENSE.
+
+SOURCES
+
+Real recordings
+  Recordings of the two speakers named in README.md. The recordings themselves
+  are not included here.
+
+Synthetic training clips
+  Generated with shanaka95/sinhala-tts-omnivoice (revision 7680d99), a Sinhala
+  fine-tune of OmniVoice by k2-fsa. Model weights: CC BY-NC 4.0.
+  https://huggingface.co/shanaka95/sinhala-tts-omnivoice
+  https://huggingface.co/k2-fsa/OmniVoice
+  Its own data sources, including some whose permission its author lists as
+  not yet arranged, are in that repository's CREDITS.md.
+
+Audio tokenizer inside that model (used to make the clips, not included here)
+  Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson
+  AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta
+  Llama 3 Community License, Copyright Meta Platforms, Inc., All Rights
+  Reserved.
+  Boson Higgs Audio 2 is licensed under the Boson Community License, Copyright
+  (c) Boson AI USA, Inc. All Rights Reserved.
+  Meta Llama 3 is licensed under the Meta Llama 3 Community License, Copyright
+  (c) Meta Platforms, Inc. All Rights Reserved.
+  https://huggingface.co/k2-fsa/OmniVoice/blob/main/audio_tokenizer/LICENSE
+
+Starting voice
+  Piper si_LK "google" medium, from rhasspy/piper-checkpoints (MIT), trained on
+  OpenSLR 30 by Google (CC BY-SA 4.0). Changed here by fine-tuning on new voices
+  and storing the weights as 8-bit numbers.
+  https://huggingface.co/datasets/rhasspy/piper-checkpoints
+  https://openslr.org/30/
+
+VOICES
+
+The licence covers copyright. It does not give permission to use the identity
+of the people whose voices these are. See "Whose voices these are" in README.md.
