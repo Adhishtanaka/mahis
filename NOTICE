@@ -5,8 +5,8 @@ Licensed under CC BY-NC 4.0. See LICENSE.
 SOURCES
 
 Real recordings
-  Recordings of the two speakers named in README.md. The recordings themselves
-  are not included here.
+  Belong to Adhishtanaka Kulasooriya and Niveesha Vihangana. The recordings
+  themselves are not included here.
 
 Synthetic training clips
   Generated with shanaka95/sinhala-tts-omnivoice (revision 7680d99), a Sinhala
