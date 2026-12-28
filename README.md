@@ -6,7 +6,7 @@ It is fine-tuned from [Piper's Sinhala voice](https://huggingface.co/datasets/rh
 
 ## Whose voices these are
 
-The voices belong to Thiramithu Kulasooriya and Niveesha Nandasena. The real voice recordings used in training belong to Adhishtanaka Kulasooriya and Niveesha Vihangana. They are all real people, so please don't use this model to harm them or anyone else. That means no impersonating them, no scams or fake recordings, no harassment, and no sexual or hateful content in their voices. If you share audio made with it, say that it is AI-generated.
+These voices belong to Adhishtanaka Kulasooriya and Niveesha Vihangana. They are real people, so please don't use this model to harm them or anyone else. That means no impersonating them, no scams or fake recordings, no harassment, and no sexual or hateful content in their voices. If you share audio made with it, say that it is AI-generated.
 
 ## Samples
 
