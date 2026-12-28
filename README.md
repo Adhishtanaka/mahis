@@ -75,7 +75,11 @@ Training took 15 hours on an L4 GPU in Google Colab. The data was 4,064 clips, a
 | `her_angry` | 216 | 12 |
 | Total | 4,064 | 249 |
 
-The happy, sad and angry speakers each had only 12 to 17 minutes to learn from, far less than the two normal voices.
+## Limitations
+
+The emotions are the weak spot. The happy, sad and angry versions don't always sound as strong as the words, and angry is the least convincing. Each mood had only 12 to 17 minutes of training audio, so that is the likely cause, and more recordings should help.
+
+It also helps to write text that fits the mood. Short, sharp sentences suit angry better than long ones. If you just need clear speech, use the normal `me` and `her` voices, which had over an hour of audio each.
 
 ## Train your own
 
